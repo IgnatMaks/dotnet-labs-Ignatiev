@@ -1,0 +1,16 @@
+D:\VNTU\3 KURS\5 Semestr\Розробка проектів засобами платформи .NET. - Done\GitHub\dotnet-labs-Ignatiev\PriceComparison\PriceComparison\bin\Debug\net10.0\PriceComparison.exe
+D:\VNTU\3 KURS\5 Semestr\Розробка проектів засобами платформи .NET. - Done\GitHub\dotnet-labs-Ignatiev\PriceComparison\PriceComparison\bin\Debug\net10.0\PriceComparison.deps.json
+D:\VNTU\3 KURS\5 Semestr\Розробка проектів засобами платформи .NET. - Done\GitHub\dotnet-labs-Ignatiev\PriceComparison\PriceComparison\bin\Debug\net10.0\PriceComparison.runtimeconfig.json
+D:\VNTU\3 KURS\5 Semestr\Розробка проектів засобами платформи .NET. - Done\GitHub\dotnet-labs-Ignatiev\PriceComparison\PriceComparison\bin\Debug\net10.0\PriceComparison.dll
+D:\VNTU\3 KURS\5 Semestr\Розробка проектів засобами платформи .NET. - Done\GitHub\dotnet-labs-Ignatiev\PriceComparison\PriceComparison\bin\Debug\net10.0\PriceComparison.pdb
+D:\VNTU\3 KURS\5 Semestr\Розробка проектів засобами платформи .NET. - Done\GitHub\dotnet-labs-Ignatiev\PriceComparison\PriceComparison\obj\Debug\net10.0\PriceComparison.GeneratedMSBuildEditorConfig.editorconfig
+D:\VNTU\3 KURS\5 Semestr\Розробка проектів засобами платформи .NET. - Done\GitHub\dotnet-labs-Ignatiev\PriceComparison\PriceComparison\obj\Debug\net10.0\PriceComparison.AssemblyInfoInputs.cache
+D:\VNTU\3 KURS\5 Semestr\Розробка проектів засобами платформи .NET. - Done\GitHub\dotnet-labs-Ignatiev\PriceComparison\PriceComparison\obj\Debug\net10.0\PriceComparison.AssemblyInfo.cs
+D:\VNTU\3 KURS\5 Semestr\Розробка проектів засобами платформи .NET. - Done\GitHub\dotnet-labs-Ignatiev\PriceComparison\PriceComparison\obj\Debug\net10.0\PriceComparison.csproj.CoreCompileInputs.cache
+D:\VNTU\3 KURS\5 Semestr\Розробка проектів засобами платформи .NET. - Done\GitHub\dotnet-labs-Ignatiev\PriceComparison\PriceComparison\obj\Debug\net10.0\PriceComparison.sourcelink.json
+D:\VNTU\3 KURS\5 Semestr\Розробка проектів засобами платформи .NET. - Done\GitHub\dotnet-labs-Ignatiev\PriceComparison\PriceComparison\obj\Debug\net10.0\PriceComparison.dll
+D:\VNTU\3 KURS\5 Semestr\Розробка проектів засобами платформи .NET. - Done\GitHub\dotnet-labs-Ignatiev\PriceComparison\PriceComparison\obj\Debug\net10.0\refint\PriceComparison.dll
+D:\VNTU\3 KURS\5 Semestr\Розробка проектів засобами платформи .NET. - Done\GitHub\dotnet-labs-Ignatiev\PriceComparison\PriceComparison\obj\Debug\net10.0\PriceComparison.pdb
+D:\VNTU\3 KURS\5 Semestr\Розробка проектів засобами платформи .NET. - Done\GitHub\dotnet-labs-Ignatiev\PriceComparison\PriceComparison\obj\Debug\net10.0\PriceComparison.genruntimeconfig.cache
+D:\VNTU\3 KURS\5 Semestr\Розробка проектів засобами платформи .NET. - Done\GitHub\dotnet-labs-Ignatiev\PriceComparison\PriceComparison\obj\Debug\net10.0\ref\PriceComparison.dll
+D:\VNTU\3 KURS\5 Semestr\Розробка проектів засобами платформи .NET. - Done\GitHub\dotnet-labs-Ignatiev\PriceComparison\PriceComparison\obj\Debug\net10.0\PriceCom.614CF967.Up2Date
