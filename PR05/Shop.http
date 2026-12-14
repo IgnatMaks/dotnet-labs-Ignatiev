@@ -1,0 +1,20 @@
+@host = http://localhost:5105
+
+### Категорії
+GET {{host}}/api/categories
+
+### Товар за номером
+GET {{host}}/api/products/1
+
+### Товари категорії
+GET {{host}}/api/categories/2/products
+
+### Неіснуючий товар
+GET {{host}}/api/products/99999
+
+### Дублікат артикула
+POST {{host}}/api/products
+Content-Type: application/json
+
+{"categoryId":2,"name":"Тестовий телефон","sku":"PH-001","stock":1,"price":100}
+
