@@ -1,0 +1,45 @@
+@host = http://localhost:5106
+
+### Категорії
+GET {{host}}/api/categories
+
+### Товар за номером
+GET {{host}}/api/products/1
+
+### Товари категорії
+GET {{host}}/api/categories/2/products
+
+### Неіснуючий товар
+GET {{host}}/api/products/99999
+
+### Друга сторінка за ціною
+GET {{host}}/api/products?categoryId=2&sortBy=price&page=2&pageSize=2
+
+### Дублікат артикула
+POST {{host}}/api/products
+Content-Type: application/json
+
+{"categoryId":2,"name":"Тестовий телефон","sku":"PH-001","stock":1,"price":100}
+
+### Створити нове замовлення
+# @name order
+POST {{host}}/api/orders
+Content-Type: application/json
+
+{"customerId":1}
+
+### Додати позицію
+POST {{host}}/api/orders/{{order.response.body.$.id}}/items
+Content-Type: application/json
+
+{"productId":1,"quantity":2}
+
+### Деталі замовлення
+GET {{host}}/api/orders/{{order.response.body.$.id}}
+
+### Підтвердити
+POST {{host}}/api/orders/{{order.response.body.$.id}}/confirm
+
+### Скасувати
+POST {{host}}/api/orders/{{order.response.body.$.id}}/cancel
+
