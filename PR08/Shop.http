@@ -1,0 +1,77 @@
+@host = http://localhost:5108
+
+### Категорії
+GET {{host}}/api/categories
+
+### Товар за номером
+GET {{host}}/api/products/1
+
+### Товари категорії
+GET {{host}}/api/categories/2/products
+
+### Неіснуючий товар
+GET {{host}}/api/products/99999
+
+### Друга сторінка за ціною
+GET {{host}}/api/products?categoryId=2&sortBy=price&page=2&pageSize=2
+
+### Вхід покупця
+# @name login
+POST {{host}}/api/auth/login
+Content-Type: application/json
+
+{"email":"customer@example.com","password":"Customer123!"}
+
+### Власний профіль
+GET {{host}}/api/me
+Authorization: Bearer {{login.response.body.$.accessToken}}
+
+### Замовлення покупця
+GET {{host}}/api/me/orders
+Authorization: Bearer {{login.response.body.$.accessToken}}
+
+### Вхід менеджера
+# @name staff
+POST {{host}}/api/auth/login
+Content-Type: application/json
+
+{"email":"staff@example.com","password":"Staff123!"}
+
+### Створити нове замовлення
+# @name order
+POST {{host}}/api/orders
+Authorization: Bearer {{login.response.body.$.accessToken}}
+Content-Type: application/json
+
+{}
+
+### Порожнє замовлення, 422
+POST {{host}}/api/orders/{{order.response.body.$.id}}/confirm
+Authorization: Bearer {{staff.response.body.$.accessToken}}
+
+### Перевищення залишку, 422 на вихідній базі
+POST {{host}}/api/orders/{{order.response.body.$.id}}/items
+Authorization: Bearer {{login.response.body.$.accessToken}}
+Content-Type: application/json
+
+{"productId":1,"quantity":27}
+
+### Додати позицію
+POST {{host}}/api/orders/{{order.response.body.$.id}}/items
+Authorization: Bearer {{login.response.body.$.accessToken}}
+Content-Type: application/json
+
+{"productId":1,"quantity":2}
+
+### Деталі замовлення
+GET {{host}}/api/orders/{{order.response.body.$.id}}
+Authorization: Bearer {{login.response.body.$.accessToken}}
+
+### Підтвердити
+POST {{host}}/api/orders/{{order.response.body.$.id}}/confirm
+Authorization: Bearer {{staff.response.body.$.accessToken}}
+
+### Скасувати
+POST {{host}}/api/orders/{{order.response.body.$.id}}/cancel
+Authorization: Bearer {{login.response.body.$.accessToken}}
+
